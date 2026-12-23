@@ -11,6 +11,9 @@
 # Ignore all environment files.
 /.env*
 
+# Include environment variables template.
+!/.env.example
+
 # Ignore all logfiles and tempfiles.
 /log/*
 /tmp/*
